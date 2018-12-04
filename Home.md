@@ -5,8 +5,7 @@
 * Ich bin siebenunddreißig Jahre alt. (Wie alt sind Sie?)
 * Ich komme aus der Ukraine, jetzt wohne Ich in in Neuenhagen, Brandenburg. (Woher kommen Sie?)
 * Ich bin Programmierer. (Was sind Sie von Beruf?)
-* Meine Mutter Sprache ist Ukrainisch. (Welche Sprachen sprechen Sie?)
-* Ich spreche auf Russisch und Englisch. (???)
+* Meine Mutter Sprache ist Ukrainisch. Ich spreche auf Russisch und Englisch. (Welche Sprachen sprechen Sie?)
 * Ich lerne jetzt Deutsch. (Was lernen Sie?)
 
 ```
